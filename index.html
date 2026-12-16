@@ -55,6 +55,8 @@ main{max-width:520px;margin:0 auto;background:#fff}
 .prod{flex:0 0 44%;scroll-snap-align:start;user-select:none}
 .prod .ph{position:relative;aspect-ratio:1/1.12;border-radius:var(--r);background:linear-gradient(180deg,#F5F7FB,#E7ECF7);display:flex;align-items:flex-end;justify-content:center;padding:0 14px 16%}
 .prod .ph img{height:66%;width:auto;max-width:100%;object-fit:contain;filter:drop-shadow(0 10px 14px rgba(0,30,90,.16));-webkit-user-drag:none}
+.prod .ph img.sq{position:absolute;left:0;top:4%;width:100%;height:96%;max-width:none}
+.g2c.lips{grid-template-columns:repeat(3,1fr);gap:16px 8px}.lips .pc h3{font-size:13px}
 .prod .ph img.wide{height:auto;width:100%;max-height:60%;margin-bottom:6%}
 .badge{position:absolute;left:10px;top:10px;height:24px;padding:0 9px;border-radius:99px;background:var(--navy);color:#fff;font-size:12px;font-weight:600;display:flex;align-items:center}
 .prod .kind{font-size:12px;font-weight:600;color:var(--navy);margin-top:12px}
@@ -192,7 +194,7 @@ details[open] summary:after{transform:rotate(-135deg)}
   <div class="railwrap">
   <button class="arrow prev" aria-label="prev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M15 5l-7 7 7 7"/></svg></button>
   <div class="rail">
-    <div class="prod"><div class="ph"><span class="badge" data-i18n="bPre"></span><img src="assets/lip-00-notice.webp" alt=""></div><p class="kind" data-i18n="k1"></p><h3 data-i18n="p1"></h3><p data-i18n="p1s"></p></div>
+    <div class="prod"><div class="ph"><span class="badge" data-i18n="bPre"></span><img class="sq" src="p/lip-trio.webp" alt=""></div><p class="kind" data-i18n="k1"></p><h3 data-i18n="p1"></h3><p data-i18n="p1s"></p></div>
     <div class="prod"><div class="ph"><span class="badge" data-i18n="bLtd"></span><img class="wide" src="assets/set-hydro-open.webp" alt=""></div><p class="kind" data-i18n="k2"></p><h3 data-i18n="p2"></h3><p data-i18n="p2s"></p></div>
     <div class="prod"><div class="ph"><img src="assets/skincare-hydro-mask.png" alt=""></div><p class="kind" data-i18n="k3"></p><h3 data-i18n="p3"></h3></div>
     <div class="prod"><div class="ph"><img src="assets/skincare-hydro-serum.png" alt=""></div><p class="kind" data-i18n="k4"></p><h3 data-i18n="p4"></h3></div>
@@ -204,7 +206,7 @@ details[open] summary:after{transform:rotate(-135deg)}
   <div class="dots" aria-hidden="true"></div>
   <button class="more" id="moreBtn" aria-expanded="false" aria-controls="all13"><span data-i18n="more"></span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M6 9l6 6 6-6"/></svg></button>
 <div class="all13" id="all13" hidden>
-  <p class="grp" data-i18n="grpLip"></p><div class="g2c">
+  <p class="grp" data-i18n="grpLip"></p><div class="g2c lips">
     <div class="pc"><div class="ph"><img src="p/lip-00-notice.webp" alt="" loading="lazy"></div><h3 data-i18n="pn1"></h3></div>
     <div class="pc"><div class="ph"><img src="p/lip-01-notice.webp" alt="" loading="lazy"></div><h3 data-i18n="pn2"></h3></div>
     <div class="pc"><div class="ph"><img src="p/lip-intensive-notice.webp" alt="" loading="lazy"></div><h3 data-i18n="pn3"></h3></div>
