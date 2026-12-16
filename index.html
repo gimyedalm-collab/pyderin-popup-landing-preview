@@ -403,6 +403,6 @@ rail.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse')return;down=t
 addEventListener('pointermove',e=>{if(!down)return;const dx=e.clientX-sx;if(Math.abs(dx)>4){moved=true;rail.classList.add('drag')}rail.scrollLeft=sl-dx});
 addEventListener('pointerup',()=>{if(!down)return;down=false;if(moved){rail.classList.remove('drag');const i=Math.round(rail.scrollLeft/step());rail.scrollTo({left:i*step(),behavior:'smooth'})}});
 // one range style everywhere: thin no-break spaces around the en dash
-{const w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);let n;while(n=w.nextNode())if(n.nodeValue.includes('–'))n.nodeValue=n.nodeValue.replace(/\s*–\s*/g,'\u202F–\u202F')}
+{const w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);let n;while(n=w.nextNode())if(n.nodeValue.includes('–')){n.nodeValue=n.nodeValue.replace(/\s*–\s*/g,'\u202F–\u202F');n.parentElement.style.fontFeatureSettings="'case' 1"}}
 </script>
 </body></html>
